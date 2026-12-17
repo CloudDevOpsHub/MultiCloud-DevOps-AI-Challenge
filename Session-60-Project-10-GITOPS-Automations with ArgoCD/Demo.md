@@ -81,8 +81,9 @@ kubectl create namespace argocd
 kubectl apply -n argocd -f https://raw.githubusercontent.com/argoproj/argo-cd/stable/manifests/install.yaml
 kubectl apply --server-side --force-conflicts -n argocd -f https://raw.githubusercontent.com/argoproj/argo-cd/stable/manifests/install.yaml
 kubectl wait --for=condition=Ready pods --all -n argocd --timeout=180s
-kubectl -n argocd get secret argocd-initial-admin-secret -o jsonpath="{.data.password}" | base64 -d; echo
+
 Expose LoadBalancer from UI of GCP
+
 kubectl get pods -n argocd
 ```
 
@@ -101,7 +102,7 @@ kubectl -n argocd get secret argocd-initial-admin-secret \
 kubectl port-forward svc/argocd-server -n argocd 8080:443
 ```
 
-- Open **https://localhost:8080** → certificate warning accept karo
+- Open **https://ExternalIP:8080** → certificate warning accept karo
 - Username: `admin` · Password: upar wala output
 
 ---
