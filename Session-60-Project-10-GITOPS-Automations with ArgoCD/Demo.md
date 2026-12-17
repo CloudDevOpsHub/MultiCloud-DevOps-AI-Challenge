@@ -158,6 +158,7 @@ git clone https://github.com/CloudDevOpsHub/argocd-gitops.git
 cd argocd-gitops
 kubectl apply -f argocd/argocd-app.yaml
 kubectl get applications -n argocd
+kubectl get svc -n demo-app
 ```
 
 ---
