@@ -85,6 +85,7 @@ kubectl wait --for=condition=Ready pods --all -n argocd --timeout=180s
 Expose LoadBalancer from UI of GCP
 
 kubectl get pods -n argocd
+kubectl get svc -n argocd
 ```
 
 Expected pods: `argocd-server`, `argocd-repo-server`, `argocd-application-controller`, `argocd-redis`, `argocd-dex-server`, `argocd-applicationset-controller`, `argocd-notifications-controller`.
