@@ -80,6 +80,8 @@ kubectl config current-context   # docker-desktop
 kubectl create namespace argocd
 kubectl apply -n argocd -f https://raw.githubusercontent.com/argoproj/argo-cd/stable/manifests/install.yaml
 kubectl wait --for=condition=Ready pods --all -n argocd --timeout=180s
+kubectl -n argocd get secret argocd-initial-admin-secret -o jsonpath="{.data.password}" | base64 -d; echo
+Expose LoadBalancer from UI of GCP
 kubectl get pods -n argocd
 ```
 
