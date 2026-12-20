@@ -1,34 +1,3 @@
-# Kubernetes Day 1 – Interview Questions and Scenario-Based Answers
-
-> **Batch:** 45  
-> **Session:** Kubernetes Day 1  
-> **Focus:** Kubernetes fundamentals, GKE hands-on practice, interview preparation, and troubleshooting scenarios
-
-## Table of Contents
-
-- [Key Outcomes](#key-outcomes)
-- [Decisions Made](#decisions-made)
-- [Why Kubernetes: Architecture Rationale](#why-kubernetes-architecture-rationale)
-  - [Monolithic vs. Microservices](#monolithic-vs-microservices)
-  - [Docker vs. Kubernetes](#docker-vs-kubernetes)
-- [Kubernetes: Core Concepts Covered](#kubernetes-core-concepts-covered)
-  - [What is Kubernetes?](#what-is-kubernetes)
-  - [Cluster and Node Architecture](#cluster-node-architecture)
-  - [Pod](#pod)
-  - [Namespace](#namespace)
-  - [Services, Volumes, and Deployment](#services-volumes-deployment)
-- [Application Deployment Flow (End-to-End)](#application-deployment-flow-end-to-end)
-- [Hands-On: Cluster Creation on GCP](#hands-on-cluster-creation-on-gcp)
-  - [Cluster Configuration Used](#cluster-configuration-used)
-  - [Key Commands Executed](#key-commands-executed)
-- [Interview Preparation: Kubernetes Day 1](#interview-preparation-kubernetes-day-1)
-  - [Part 1: 20 Kubernetes Interview Questions and Answers](#part-1-20-kubernetes-interview-questions-and-answers)
-  - [Part 2: 20 Kubernetes Scenario-Based Interview Questions and Answers](#part-2-20-kubernetes-scenario-based-interview-questions-and-answers)
-- [Quick Revision: Important Commands](#quick-revision-important-commands)
-- [Practice Tasks for Students](#practice-tasks-for-students)
-
----
-
 ## Key Outcomes
 
 The session introduced Kubernetes (K8s) as a container orchestration platform, covering its architecture, core components, and rationale for adoption over standalone Docker. Participants created their first Kubernetes cluster on Google Cloud Platform (GCP), ran basic `kubectl` commands, and were introduced to namespaces and deployment manifests via YAML. The session emphasized both administrator and application deployment job roles within Kubernetes, and concluded with guidance on GCP cost management practices.
