@@ -31,7 +31,7 @@ This was the 10th and penultimate project session of a DevOps cohort (started Se
 - **`run`** — executes shell commands; multiple commands use the YAML pipe (`|`) symbol.
 - **`with:`** passes parameters to `uses`-based actions (e.g., `node-version: 24` passed to `actions/setup-node`).
 
-Keyword	Purpose
+### Keyword	Purpose
 name         	Workflow name
 on	            When workflow runs
 jobs        	Tasks to execute
