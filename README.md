@@ -688,7 +688,7 @@ Tag someone who needs a career transformation! 👇
 
 *Built by engineers, for engineers. Powered by real experience, not theory.*
 
-*✅ Mentored by Vikas Ratnawat | Microsoft MVP | Ex-PwC | Ex-Amazon | Ex-Microsoft | Ex-Google*
+*✅ Mentored by Vikas Ratnawat | Ex Microsoft MVP | PwC*
 
 *🌐 [www.clouddevopshub.com](http://www.clouddevopshub.com)*
 
