@@ -58,6 +58,13 @@ Fees · Schedule · Eligibility · Recordings · Placement Support & more.</p>
 
 ## 🎓 [→ START HERE: Open Session-0 to Accept the Challenge](./Session-00-Program-Kickoff/README.md)
 
+## 🔥 55 Sessions Challenge: Free and Open to Everyone
+
+**Learn one session → Post it on LinkedIn → Show it on your GitHub home page**
+
+### 👉 [Start the Challenge](./CHALLENGE.md) · 🏆 [See the Leaderboard](./LEADERBOARD.md)
+
+
 ## 🗺️ 10-Module Roadmap — 55 Sessions at a Glance
 
 | # | Module | Sessions | Tasks | Duration | 💰 After |
