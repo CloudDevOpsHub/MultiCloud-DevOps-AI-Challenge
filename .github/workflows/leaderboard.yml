@@ -1,0 +1,42 @@
+name: Challenge leaderboard
+
+on:
+  schedule:
+    - cron: "17 2 * * *"    # 7:47 AM IST, before class
+    - cron: "17 16 * * *"   # 9:47 PM IST, after students post
+  issues:
+    types: [opened, closed, reopened]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: read
+
+concurrency:
+  group: leaderboard
+
+jobs:
+  update:
+    # Runs only in the main repo, never in student forks
+    if: >-
+      github.repository == 'CloudDevOpsHub/MultiCloud-DevOps-AI-Challenge' &&
+      (github.event_name != 'issues' || startsWith(github.event.issue.title, '[55 Challenge]'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: Read student home pages and rebuild the leaderboard
+        run: python3 .github/scripts/leaderboard.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Save changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A LEADERBOARD.md challenge
+          git diff --cached --quiet && exit 0
+          git commit -m "Update challenge leaderboard"
+          git pull --rebase origin main
+          git push origin HEAD:main
