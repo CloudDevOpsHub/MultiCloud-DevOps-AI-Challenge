@@ -1,4 +1,4 @@
-# 🚀 55 Sessions Challenge
+# 🚀 55 Live Sessions Challenge in 90 Day's
 
 Learn one session, post it on LinkedIn, and show it on your GitHub home page. After 55 sessions you have a public portfolio you can show in any interview.
 
