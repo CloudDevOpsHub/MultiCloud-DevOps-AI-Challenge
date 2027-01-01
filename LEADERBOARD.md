@@ -2,7 +2,7 @@
 
 Updated automatically, morning and night. [Join the challenge](CHALLENGE.md)
 
-**9** joined · **1** sessions completed · **0** finished
+**10** joined · **1** sessions completed · **0** finished
 
 | Rank | Student | Sessions | Level | Latest LinkedIn post |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@ Updated automatically, morning and night. [Join the challenge](CHALLENGE.md)
 | 4 | [ArvinShine](https://github.com/ArvinShine) | 0 / 55 | 👋 Joined | Not yet |
 | 5 | [Avishek270184](https://github.com/Avishek270184) | 0 / 55 | 👋 Joined | Not yet |
 | 6 | [chinmaypatel3252](https://github.com/chinmaypatel3252) | 0 / 55 | 👋 Joined | Not yet |
-| 7 | [Marquis142](https://github.com/Marquis142) | 0 / 55 | 👋 Joined | Not yet |
-| 8 | [rahulmishra1989](https://github.com/rahulmishra1989) | 0 / 55 | 👋 Joined | Not yet |
-| 9 | [vivugov2026](https://github.com/vivugov2026) | 0 / 55 | 👋 Joined | Not yet |
+| 7 | [imanuj04](https://github.com/imanuj04) | 0 / 55 | 👋 Joined | Not yet |
+| 8 | [Marquis142](https://github.com/Marquis142) | 0 / 55 | 👋 Joined | Not yet |
+| 9 | [rahulmishra1989](https://github.com/rahulmishra1989) | 0 / 55 | 👋 Joined | Not yet |
+| 10 | [vivugov2026](https://github.com/vivugov2026) | 0 / 55 | 👋 Joined | Not yet |
