@@ -1,0 +1,31 @@
+name: Join the 55 Sessions Challenge
+description: Takes 1 minute. Your progress card is created automatically after you submit.
+title: "[55 Challenge] I accept the challenge"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please keep the title as it is. This page is public, so do not write your phone number or email here.
+  - type: input
+    id: linkedin
+    attributes:
+      label: Your LinkedIn profile link
+      placeholder: https://www.linkedin.com/in/your-name
+    validations:
+      required: true
+  - type: input
+    id: goal
+    attributes:
+      label: Your goal in one line
+      placeholder: I want to become a DevOps Engineer
+    validations:
+      required: false
+  - type: checkboxes
+    id: ready
+    attributes:
+      label: Before you submit
+      options:
+        - label: I have forked this repo
+          required: true
+        - label: I agree that my GitHub username, day count and latest LinkedIn post link are shown on the public leaderboard
+          required: true
