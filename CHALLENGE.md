@@ -25,7 +25,7 @@ Open the [Join form](https://github.com/CloudDevOpsHub/MultiCloud-DevOps-AI-Chal
 ```markdown
 # Hi, I am YOUR-NAME 👋
 
-I am learning Multi Cloud + DevOps with AI, one session at a time.
+I am learning Multi Cloud + DevOps with AI, 55 Live & Interactive session in 90 Day's with 10 Realtime Project's.
 
 [![My 55 Sessions Challenge](https://raw.githubusercontent.com/CloudDevOpsHub/MultiCloud-DevOps-AI-Challenge/main/challenge/cards/YOUR-USERNAME.svg)](https://github.com/CloudDevOpsHub/MultiCloud-DevOps-AI-Challenge)
 
@@ -53,26 +53,29 @@ On your profile, click **Customize your pins** and select `MultiCloud-DevOps-AI-
 ### Step 5: Announce it on LinkedIn
 
 ```
-I have accepted the 55 Sessions Challenge by CloudDevOpsHub.
+I have accepted the 55 Live & Interactive Multi Cloud + DevOps With AI Bootcamp Sessions Challenge by @CloudDevOpsHub Community.
 
-One session at a time, I will learn Multi Cloud + DevOps with AI and share my work here.
+One session at a time for next 2.5 Month's, I will learn Multi Cloud + DevOps with AI and share my Progress here.
 
 My goal: [write your goal]
 My progress: https://github.com/YOUR-USERNAME
 
-#55SessionsChallenge #CloudDevOpsHub #DevOps
+My Host & Dost Vikas Sir  https://www.linkedin.com/in/vikasratnawat/
+
+#55SessionsChallenge #CloudDevOpsHub #DevOps #MultiCloudDevOpswithAI #VikasRatnawat #AWS #GCP #Azure 
+
 ```
 
 ---
 
 ## 🔁 Every session (3 steps, about 10 minutes)
 
-**1. Learn and take a screenshot.** Finish the session tasks. In your fork, open the `my-progress` folder and upload it as `day-05.png` (use your session number).
+**1. Learn and take a screenshot of Practical's & learnings.** Finish the session tasks. In your fork, open the `my-progress` folder and upload it as `day-05.png` (use your session number).
 
 **2. Post on LinkedIn.** Attach the screenshot and fill in these lines:
 
 ```
-Day 5 of 55: Linux basics
+Day 5 of #55SessionsChallenge : Linux basics
 
 What I learned: 
 What I built: 
@@ -80,7 +83,7 @@ Where I got stuck and how I fixed it:
 
 My progress: https://github.com/YOUR-USERNAME
 
-#55SessionsChallenge #CloudDevOpsHub #DevOps
+#55SessionsChallenge #CloudDevOpsHub #DevOps #MultiCloudDevOpswithAI #VikasRatnawat #AWS #GCP #Azure
 ```
 
 Write it in your own words. Your mistakes and fixes are what recruiters remember. Each session folder also has ready post ideas.
@@ -91,7 +94,7 @@ Write it in your own words. Your mistakes and fixes are what recruiters remember
 | 5 | Linux basics | [Post](https://www.linkedin.com/posts/...) | [Screenshots](https://github.com/YOUR-USERNAME/MultiCloud-DevOps-AI-Challenge/tree/main/my-progress) |
 ```
 
-Your card and the [Leaderboard](LEADERBOARD.md) update automatically, every morning and night.
+Your card and the [Leaderboard](LEADERBOARD.md) update automatically GITHUB Action will do All Automation's, every morning and night.
 
 ---
 
