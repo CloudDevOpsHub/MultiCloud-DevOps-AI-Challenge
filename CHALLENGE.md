@@ -1,6 +1,6 @@
-# 🚀 55 Sessions Challenge
+# 🚀 55 Multi Cloud + DevOps with AI Sessions Challenge
 
-Learn one session, post it on LinkedIn, and show it on your GitHub home page. After 55 sessions you have a public portfolio you can show in any interview.
+Learn 1 session Everyday, post it on LinkedIn, and show it on your GitHub home page. After 55 sessions you have a public portfolio you can show in any interview.
 
 **It is free and open to everyone. Start any day.** Day 1 means Session 01, not a calendar date. If you miss a day, continue from where you stopped.
 
