@@ -2,7 +2,7 @@
 
 Updated automatically, morning and night. [Join the challenge](CHALLENGE.md)
 
-**14** joined · **1** sessions completed · **0** finished
+**15** joined · **1** sessions completed · **0** finished
 
 | Rank | Student | Sessions | Level | Latest LinkedIn post |
 |---|---|---|---|---|
@@ -19,4 +19,5 @@ Updated automatically, morning and night. [Join the challenge](CHALLENGE.md)
 | 11 | [rahulmishra1989](https://github.com/rahulmishra1989) | 0 / 55 | 👋 Joined | Not yet |
 | 12 | [vivugov2026](https://github.com/vivugov2026) | 0 / 55 | 👋 Joined | Not yet |
 | 13 | [abdulkhan860-ab](https://github.com/abdulkhan860-ab) | 0 / 55 | 👋 Joined | Not yet |
-| 14 | [noopurpadalia](https://github.com/noopurpadalia) | 0 / 55 | 👋 Joined | Not yet |
+| 14 | [alokentertainmentin-prog](https://github.com/alokentertainmentin-prog) | 0 / 55 | 👋 Joined | Not yet |
+| 15 | [noopurpadalia](https://github.com/noopurpadalia) | 0 / 55 | 👋 Joined | Not yet |
