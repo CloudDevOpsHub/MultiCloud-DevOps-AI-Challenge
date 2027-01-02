@@ -2,7 +2,7 @@
 
 Updated automatically, morning and night. [Join the challenge](CHALLENGE.md)
 
-**24** joined · **1** sessions completed · **0** finished
+**25** joined · **1** sessions completed · **0** finished
 
 | Rank | Student | Sessions | Level | Latest LinkedIn post |
 |---|---|---|---|---|
@@ -25,8 +25,9 @@ Updated automatically, morning and night. [Join the challenge](CHALLENGE.md)
 | 17 | [manojpumca](https://github.com/manojpumca) | 0 / 55 | 👋 Joined | Not yet |
 | 18 | [mauryahimanshu88](https://github.com/mauryahimanshu88) | 0 / 55 | 👋 Joined | Not yet |
 | 19 | [Mukessh05](https://github.com/Mukessh05) | 0 / 55 | 👋 Joined | Not yet |
-| 20 | [noopurpadalia](https://github.com/noopurpadalia) | 0 / 55 | 👋 Joined | Not yet |
-| 21 | [pankajnegideveloper-lang](https://github.com/pankajnegideveloper-lang) | 0 / 55 | 👋 Joined | Not yet |
-| 22 | [prahi9660](https://github.com/prahi9660) | 0 / 55 | 👋 Joined | Not yet |
-| 23 | [ravidangi41](https://github.com/ravidangi41) | 0 / 55 | 👋 Joined | Not yet |
-| 24 | [YashSharma88](https://github.com/YashSharma88) | 0 / 55 | 👋 Joined | Not yet |
+| 20 | [narsimham-k](https://github.com/narsimham-k) | 0 / 55 | 👋 Joined | Not yet |
+| 21 | [noopurpadalia](https://github.com/noopurpadalia) | 0 / 55 | 👋 Joined | Not yet |
+| 22 | [pankajnegideveloper-lang](https://github.com/pankajnegideveloper-lang) | 0 / 55 | 👋 Joined | Not yet |
+| 23 | [prahi9660](https://github.com/prahi9660) | 0 / 55 | 👋 Joined | Not yet |
+| 24 | [ravidangi41](https://github.com/ravidangi41) | 0 / 55 | 👋 Joined | Not yet |
+| 25 | [YashSharma88](https://github.com/YashSharma88) | 0 / 55 | 👋 Joined | Not yet |
