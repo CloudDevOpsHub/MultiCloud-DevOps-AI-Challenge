@@ -2,7 +2,7 @@
 
 Updated automatically, morning and night. [Join the challenge](CHALLENGE.md)
 
-**26** joined · **1** sessions completed · **0** finished
+**27** joined · **1** sessions completed · **0** finished
 
 | Rank | Student | Sessions | Level | Latest LinkedIn post |
 |---|---|---|---|---|
@@ -23,12 +23,13 @@ Updated automatically, morning and night. [Join the challenge](CHALLENGE.md)
 | 15 | [Anjani01499](https://github.com/Anjani01499) | 0 / 55 | 👋 Joined | Not yet |
 | 16 | [Chandrashekhar-80k](https://github.com/Chandrashekhar-80k) | 0 / 55 | 👋 Joined | Not yet |
 | 17 | [kunalgo05](https://github.com/kunalgo05) | 0 / 55 | 👋 Joined | Not yet |
-| 18 | [manojpumca](https://github.com/manojpumca) | 0 / 55 | 👋 Joined | Not yet |
-| 19 | [mauryahimanshu88](https://github.com/mauryahimanshu88) | 0 / 55 | 👋 Joined | Not yet |
-| 20 | [Mukessh05](https://github.com/Mukessh05) | 0 / 55 | 👋 Joined | Not yet |
-| 21 | [narsimham-k](https://github.com/narsimham-k) | 0 / 55 | 👋 Joined | Not yet |
-| 22 | [noopurpadalia](https://github.com/noopurpadalia) | 0 / 55 | 👋 Joined | Not yet |
-| 23 | [pankajnegideveloper-lang](https://github.com/pankajnegideveloper-lang) | 0 / 55 | 👋 Joined | Not yet |
-| 24 | [prahi9660](https://github.com/prahi9660) | 0 / 55 | 👋 Joined | Not yet |
-| 25 | [ravidangi41](https://github.com/ravidangi41) | 0 / 55 | 👋 Joined | Not yet |
-| 26 | [YashSharma88](https://github.com/YashSharma88) | 0 / 55 | 👋 Joined | Not yet |
+| 18 | [makhijaviren3-hub](https://github.com/makhijaviren3-hub) | 0 / 55 | 👋 Joined | Not yet |
+| 19 | [manojpumca](https://github.com/manojpumca) | 0 / 55 | 👋 Joined | Not yet |
+| 20 | [mauryahimanshu88](https://github.com/mauryahimanshu88) | 0 / 55 | 👋 Joined | Not yet |
+| 21 | [Mukessh05](https://github.com/Mukessh05) | 0 / 55 | 👋 Joined | Not yet |
+| 22 | [narsimham-k](https://github.com/narsimham-k) | 0 / 55 | 👋 Joined | Not yet |
+| 23 | [noopurpadalia](https://github.com/noopurpadalia) | 0 / 55 | 👋 Joined | Not yet |
+| 24 | [pankajnegideveloper-lang](https://github.com/pankajnegideveloper-lang) | 0 / 55 | 👋 Joined | Not yet |
+| 25 | [prahi9660](https://github.com/prahi9660) | 0 / 55 | 👋 Joined | Not yet |
+| 26 | [ravidangi41](https://github.com/ravidangi41) | 0 / 55 | 👋 Joined | Not yet |
+| 27 | [YashSharma88](https://github.com/YashSharma88) | 0 / 55 | 👋 Joined | Not yet |
