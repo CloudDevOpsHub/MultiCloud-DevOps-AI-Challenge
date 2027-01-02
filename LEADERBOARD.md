@@ -2,7 +2,7 @@
 
 Updated automatically, morning and night. [Join the challenge](CHALLENGE.md)
 
-**19** joined · **1** sessions completed · **0** finished
+**20** joined · **1** sessions completed · **0** finished
 
 | Rank | Student | Sessions | Level | Latest LinkedIn post |
 |---|---|---|---|---|
@@ -21,7 +21,8 @@ Updated automatically, morning and night. [Join the challenge](CHALLENGE.md)
 | 13 | [abdulkhan860-ab](https://github.com/abdulkhan860-ab) | 0 / 55 | 👋 Joined | Not yet |
 | 14 | [alokentertainmentin-prog](https://github.com/alokentertainmentin-prog) | 0 / 55 | 👋 Joined | Not yet |
 | 15 | [kunalgo05](https://github.com/kunalgo05) | 0 / 55 | 👋 Joined | Not yet |
-| 16 | [Mukessh05](https://github.com/Mukessh05) | 0 / 55 | 👋 Joined | Not yet |
-| 17 | [noopurpadalia](https://github.com/noopurpadalia) | 0 / 55 | 👋 Joined | Not yet |
-| 18 | [prahi9660](https://github.com/prahi9660) | 0 / 55 | 👋 Joined | Not yet |
-| 19 | [YashSharma88](https://github.com/YashSharma88) | 0 / 55 | 👋 Joined | Not yet |
+| 16 | [mauryahimanshu88](https://github.com/mauryahimanshu88) | 0 / 55 | 👋 Joined | Not yet |
+| 17 | [Mukessh05](https://github.com/Mukessh05) | 0 / 55 | 👋 Joined | Not yet |
+| 18 | [noopurpadalia](https://github.com/noopurpadalia) | 0 / 55 | 👋 Joined | Not yet |
+| 19 | [prahi9660](https://github.com/prahi9660) | 0 / 55 | 👋 Joined | Not yet |
+| 20 | [YashSharma88](https://github.com/YashSharma88) | 0 / 55 | 👋 Joined | Not yet |
